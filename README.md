@@ -15,7 +15,10 @@
 - **Event:** GovHack 2024 (September 2024).
 - **Award:** Winner, *AI Solutions to Real Life Problems* challenge, sponsored by Infosys.
 - **Team:** Team Coco. Code commits by [Swikar Adhikari](https://github.com/realswikarrr).
-- **My role (Sorabh "Soul" Sharma):** _to be confirmed._
+- **My role (Sorabh "Soul" Sharma): team lead and data lead.**
+  - Proposed the core idea: a real-time, multilingual AI assistant for tax and super.
+  - Found and cleaned the data. The data didn't point to a clear direction on its own, so I chose which questions the tool should answer.
+  - Directed the developers on what to build and how it should look. The developers wrote the code.
 
 ## Table of Contents
 - [EquiTax AI - Taxation Made Equal](#equitax-ai---taxation-made-equal)

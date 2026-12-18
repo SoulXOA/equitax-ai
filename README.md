@@ -13,7 +13,7 @@
 ## Team, award and my role
 
 - **Event:** GovHack 2024 (September 2024).
-- **Award:** Winner, *AI Solutions to Real Life Problems* challenge, sponsored by Infosys.
+- **Award:** Winner, *AI in Governance* award, sponsored by Infosys.
 - **Team:** 5 members: 2 developers, 1 helping with the data, 1 on the final video, and me leading the team. Code commits by [Swikar Adhikari](https://github.com/realswikarrr).
 - **My role (Sorabh "Soul" Sharma): team lead and data lead.**
   - Proposed the core idea: a real-time, multilingual AI assistant for tax and super.

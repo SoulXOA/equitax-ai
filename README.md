@@ -8,6 +8,15 @@
 
 **EquiTax AI** is an AI-powered voice and chat assistant built to provide disabled individuals with real-time, AI-generated information regarding Australian taxation and superannuation. This application supports multiple languages, making it accessible to a diverse population, including vulnerable communities such as migrants and the elderly.
 
+> **About this copy.** This is a copy of the team's GovHack 2024 repository, [realswikarrr/teamcoco](https://github.com/realswikarrr/teamcoco), kept on [SoulXOA](https://github.com/SoulXOA)'s GitHub as part of their portfolio. The full commit history and original authorship are kept as they were. One file was removed from the history: `mainapp/.env`, which held an API key. To run the app, add your own key as described in [Installation](#installation).
+
+## Team, award and my role
+
+- **Event:** GovHack 2024 (September 2024).
+- **Award:** Winner, *AI Solutions to Real Life Problems* challenge, sponsored by Infosys.
+- **Team:** Team Coco. Code commits by [Swikar Adhikari](https://github.com/realswikarrr).
+- **My role (Sorabh "Soul" Sharma):** _to be confirmed._
+
 ## Table of Contents
 - [EquiTax AI - Taxation Made Equal](#equitax-ai---taxation-made-equal)
     - [**GovHack 2024 Submission**](#govhack-2024-submission)
